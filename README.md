@@ -2,4 +2,4 @@
 
 The moose up there is from one of my free low-poly packs. You can turn it into a sprite in your browser with [animal-sprite-maker](https://github.com/istep94/animal-sprite-maker).
 
-[itch.io](https://istep94.itch.io) · [YouTube](https://www.youtube.com/@istep94) · [istep.tools](https://istep.tools) · [X](https://x.com/istep94)
+[istep.tools](https://istep.tools) · [itch.io](https://istep94.itch.io) · [X](https://x.com/istep94) · [YouTube](https://www.youtube.com/@istep94)
