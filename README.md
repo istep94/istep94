@@ -1,5 +1,5 @@
-<img src="campfire.webp" width="100%" alt="At dusk, low-poly animals gather around a lakeside campfire beside the word iStep. A wolf howls, a fox sleeps, and a raccoon sits on a log next to a coffee pot. A fishing boat floats on the lake.">
+<img src="from-3d-to-pixel-art.webp" width="100%" alt="A lakeside sign at dusk reads FREE TOOLS, FROM 3D TO PIXEL ART. A wireframe moose stands on the left, a pixel art bear sits by the fire on the right. The borders of the low-poly scene between them slowly shift.">
 
-I make free low-poly 3D packs for games. Every animal around the campfire comes from one of my packs, including the raccoon in charge of the coffee.
+The moose up there is from one of my free low-poly packs. You can turn it into a sprite in your browser with [animal-sprite-maker](https://github.com/istep94/animal-sprite-maker).
 
 [itch.io](https://istep94.itch.io) · [istep.tools](https://istep.tools) · [X](https://x.com/istep94)
